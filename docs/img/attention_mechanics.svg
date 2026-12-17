@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="453" viewBox="0 0 1120 453" role="img" aria-labelledby="title description">
+<title id="title">Attention, values and gradients</title><desc id="description">Attention and values enter the weighted transfer together. Output projection and LayerScale are applied before taking a dot product with the target-logit gradient.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="453" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">From attention to contribution</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">One receiver, one source key · the value path followed by VITRACE</text>
+<rect x="40" y="119" width="265" height="101" rx="10" fill="#172432" stroke="#344857"/>
+<text x="58" y="156" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Value vector</text>
+<text x="58" y="188" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">48 channels per head</text>
+<rect x="40" y="231" width="265" height="101" rx="10" fill="#172432" stroke="#344857"/>
+<text x="58" y="268" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Attention weight</text>
+<text x="58" y="300" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">One coefficient per head</text>
+<rect x="399" y="157" width="302" height="136" rx="10" fill="#172432" stroke="#344857"/>
+<text x="417" y="194" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Transferred vector</text>
+<text x="417" y="226" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Weight values and join heads.</text>
+<text x="417" y="252" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Project and apply LayerScale.</text>
+<rect x="797" y="157" width="283" height="136" rx="10" fill="#172432" stroke="#344857"/>
+<text x="815" y="194" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Signed contribution</text>
+<text x="815" y="226" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Dot the transferred vector</text>
+<text x="815" y="252" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">with the logit gradient.</text>
+<path d="M310 168L351 168" stroke="#8bd8c9" stroke-width="2" fill="none"/>
+<path d="M310 280L351 280" stroke="#8bd8c9" stroke-width="2" fill="none"/>
+<path d="M351 168L351 280" stroke="#8bd8c9" stroke-width="2" fill="none"/>
+<path d="M351 225L382.0 225.0" stroke="#8bd8c9" stroke-width="2.4" fill="none"/><path d="M392 225L382.0 221.0L382.0 229.0Z" fill="#8bd8c9"/>
+<path d="M707 225L780.0 225.0" stroke="#f5cf85" stroke-width="2.4" fill="none"/><path d="M790 225L780.0 221.0L780.0 229.0Z" fill="#f5cf85"/>
+<rect x="40" y="353" width="1040" height="75" rx="10" fill="#122831" stroke="#344857"/>
+<text x="61" y="384" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" font-weight="620" text-anchor="start">The sign depends on the transfer and the gradient together.</text>
+<text x="61" y="411" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Talking-head mixing can also produce signed coefficients after softmax.</text>
+</svg>

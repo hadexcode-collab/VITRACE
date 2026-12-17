@@ -1,0 +1,197 @@
+{
+  "input": "examples/parrots.png",
+  "device": "mps",
+  "checkpoint": "cait_xs24_384.fb_dist_in1k",
+  "checkpoint_source": ".venv/cait_xs24_384.safetensors",
+  "versions": {
+    "python": "3.13.5",
+    "timm": "1.0.32",
+    "torch": "2.15.0"
+  },
+  "prediction": {
+    "id": 88,
+    "label": "macaw"
+  },
+  "target": {
+    "id": 88,
+    "label": "macaw",
+    "logit": 9.960311889648438
+  },
+  "meeting_layer": 12,
+  "meetings": {
+    "8": {
+      "patch_scores": {
+        "min": -0.1744360774755478,
+        "max": 0.4196353554725647,
+        "sum": 0.6022093089413829,
+        "positive_patches": 108,
+        "negative_patches": 88
+      },
+      "largest_patch_index": 34,
+      "component_absolute_mass": 48.34724245220423,
+      "patch_absolute_mass": 4.655090217129327,
+      "cancellation_fraction": 0.9037154968717953,
+      "background_score": -0.2269602119922638,
+      "state_dot_gradient": 0.37524932622909546,
+      "contraction_absolute_error": 2.2927997633814812e-07,
+      "difference_from_global_pixel_scaling_derivative": 0.12864444154547527,
+      "vs_gradient_times_input": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 9,
+        "magnitude_spearman": 0.6144171999139367,
+        "signed_spearman": 0.7721521408250922,
+        "sign_agreement": 0.8010204081632653
+      },
+      "vs_rollout": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 2,
+        "magnitude_spearman": 0.01607790324251528
+      },
+      "vs_primary_cut": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 13,
+        "magnitude_spearman": 0.7337599311493438,
+        "signed_spearman": 0.7382447863956203,
+        "sign_agreement": 0.8112244897959183
+      }
+    },
+    "12": {
+      "patch_scores": {
+        "min": -0.0861397460103035,
+        "max": 0.2500586211681366,
+        "sum": 0.26574320741929114,
+        "positive_patches": 105,
+        "negative_patches": 91
+      },
+      "largest_patch_index": 34,
+      "component_absolute_mass": 58.5550996735692,
+      "patch_absolute_mass": 3.067676568753086,
+      "cancellation_fraction": 0.9476104287098023,
+      "background_score": -0.27880561351776123,
+      "state_dot_gradient": -0.01306285709142685,
+      "contraction_absolute_error": 4.5099295675754547e-07,
+      "difference_from_global_pixel_scaling_derivative": -0.2078216599766165,
+      "vs_gradient_times_input": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 9,
+        "magnitude_spearman": 0.5233972698802285,
+        "signed_spearman": 0.6662145686076071,
+        "sign_agreement": 0.7448979591836735
+      },
+      "vs_rollout": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 4,
+        "magnitude_spearman": 0.025702651228394522
+      }
+    },
+    "16": {
+      "patch_scores": {
+        "min": -0.06147036701440811,
+        "max": 0.1916380524635315,
+        "sum": 0.13568716339068487,
+        "positive_patches": 99,
+        "negative_patches": 97
+      },
+      "largest_patch_index": 34,
+      "component_absolute_mass": 56.13319539278746,
+      "patch_absolute_mass": 2.2760304505354725,
+      "cancellation_fraction": 0.9594530396032306,
+      "background_score": -0.24006175994873047,
+      "state_dot_gradient": -0.10437477380037308,
+      "contraction_absolute_error": 1.7724232748150826e-07,
+      "difference_from_global_pixel_scaling_derivative": -0.33787770400522277,
+      "vs_gradient_times_input": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 8,
+        "magnitude_spearman": 0.3033317661308959,
+        "signed_spearman": 0.5146889368789296,
+        "sign_agreement": 0.6938775510204082
+      },
+      "vs_rollout": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 4,
+        "magnitude_spearman": 0.11556391396855502
+      },
+      "vs_primary_cut": {
+        "top_k": 20,
+        "largest_magnitude_overlap": 13,
+        "magnitude_spearman": 0.4962936990493191,
+        "signed_spearman": 0.6786539059200408,
+        "sign_agreement": 0.7653061224489796
+      }
+    }
+  },
+  "origin_chunk_size": 8,
+  "patch_count": 196,
+  "full_forwards_for_attribution": 1,
+  "autograd_calls_for_attribution": 1,
+  "seconds": {
+    "forward_seconds": 0.7606696250004461,
+    "backward_seconds": 0.43775279200053774,
+    "capture_and_prepare": 1.224799042000086,
+    "forward_provenance_and_fusion": 1.4420379999937722,
+    "baselines": 0.09537666700634873,
+    "total_attribution": 2.762213709000207
+  },
+  "memory": {
+    "process_rss_high_water_before_attribution_bytes": 559661056,
+    "process_rss_high_water_after_attribution_bytes": 639959040,
+    "mps_tensor_bytes_max_sampled": 272757248,
+    "mps_driver_bytes_max_sampled": 347996160,
+    "mps_sample_count": 29
+  },
+  "max_reconstruction_abs_error_by_patch_block": [
+    5.9604644775390625e-06,
+    6.67572021484375e-06,
+    6.9141387939453125e-06,
+    7.152557373046875e-06,
+    6.9141387939453125e-06,
+    6.318092346191406e-06,
+    6.318092346191406e-06,
+    6.198883056640625e-06,
+    6.4373016357421875e-06,
+    5.841255187988281e-06,
+    5.543231964111328e-06,
+    5.602836608886719e-06,
+    5.4836273193359375e-06,
+    5.364418029785156e-06,
+    5.125999450683594e-06,
+    4.76837158203125e-06
+  ],
+  "gradient_times_input": {
+    "min": -0.5669462084770203,
+    "max": 1.144615888595581,
+    "sum": 0.47356486739590764,
+    "positive_patches": 93,
+    "negative_patches": 103
+  },
+  "rollout": {
+    "min": 0.0015471886144950986,
+    "max": 0.005641183350235224,
+    "sum": 0.6343529463047162,
+    "positive_patches": 196,
+    "negative_patches": 0,
+    "class_self_mass": 0.36564725637435913
+  },
+  "verification": {
+    "native_max_logit_error": 8.642673492431641e-07,
+    "native_forwards": 1,
+    "suffix_only_forwards": 4,
+    "suffix_finite_differences": [
+      {
+        "patch_index": 34,
+        "step": 0.005,
+        "dot_product": 0.2500586211681366,
+        "central_difference": 0.2506256103515625,
+        "absolute_error": 0.0005669891834259033
+      },
+      {
+        "patch_index": 34,
+        "step": 0.0025,
+        "dot_product": 0.2500586211681366,
+        "central_difference": 0.250244140625,
+        "absolute_error": 0.00018551945686340332
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+# Tested with CPython 3.13.5 on Apple Silicon (CPU and MPS).
+torch==2.15.0
+torchvision==0.29.2
+timm==1.0.32
+Pillow==13.0.0
+numpy==2.5.5

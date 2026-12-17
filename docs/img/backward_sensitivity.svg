@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="329" viewBox="0 0 1120 329" role="img" aria-labelledby="title description">
+<title id="title">Backward target-logit gradient</title><desc id="description">Gradient flows from the chosen logit through normalization, two class-attention blocks and the later patch blocks to a chosen cut.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="329" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">Backward sensitivity starts with one logit</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Autograd differentiates the real suffix at the observed image</text>
+<rect x="40" y="131" width="248" height="121" rx="10" fill="#172432" stroke="#344857"/>
+<text x="58" y="168" fill="#f5cf85" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">G at the meeting cut</text>
+<text x="58" y="200" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">One gradient per token</text>
+<text x="58" y="226" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">and channel · 196 × 288</text>
+<rect x="326" y="131" width="220" height="121" rx="10" fill="#172432" stroke="#344857"/>
+<text x="344" y="168" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Patch blocks 13–24</text>
+<text x="344" y="200" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">All remaining patch</text>
+<text x="344" y="226" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">computations</text>
+<rect x="584" y="131" width="236" height="121" rx="10" fill="#172432" stroke="#344857"/>
+<text x="602" y="168" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Class blocks 1–2</text>
+<text x="602" y="200" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Both class updates and</text>
+<text x="602" y="226" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">their patch dependencies</text>
+<rect x="858" y="131" width="222" height="121" rx="10" fill="#172432" stroke="#344857"/>
+<text x="876" y="168" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Target logit</text>
+<text x="876" y="200" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Final normalization</text>
+<text x="876" y="226" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">and classifier</text>
+<path d="M324 190L301.0 190.0" stroke="#f5cf85" stroke-width="2.4" fill="none"/><path d="M291 190L301.0 194.0L301.0 186.0Z" fill="#f5cf85"/>
+<path d="M582 190L559.0 190.0" stroke="#f5cf85" stroke-width="2.4" fill="none"/><path d="M549 190L559.0 194.0L559.0 186.0Z" fill="#f5cf85"/>
+<path d="M856 190L833.0 190.0" stroke="#f5cf85" stroke-width="2.4" fill="none"/><path d="M823 190L833.0 194.0L833.0 186.0Z" fill="#f5cf85"/>
+<path d="M40 277L1080 277" stroke="#344857" stroke-width="2" fill="none"/>
+<text x="42" y="306" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">The gradient gives the local slope at each activation. The image stays fixed.</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="517" viewBox="0 0 1120 517" role="img" aria-labelledby="title description">
+<title id="title">Measured validation AUC</title><desc id="description">Two aligned bar charts show the original six-image CPU means for BET at three cuts and three comparators.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="517" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">Deletion and insertion favour different cuts</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Mean AUC across six unlabeled images · adapted 224-pixel model · saved CPU run</text>
+<rect x="40" y="120" width="504" height="331" rx="10" fill="#172432" stroke="#344857"/>
+<text x="59" y="158" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Deletion AUC · lower is better</text>
+<path d="M231.0 178L231.0 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="231.0" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.0</text>
+<path d="M275.8 178L275.8 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="275.8" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M320.6 178L320.6 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="320.6" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M365.4 178L365.4 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="365.4" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.3</text>
+<path d="M410.20000000000005 178L410.20000000000005 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="410.20000000000005" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.4</text>
+<path d="M455.0 178L455.0 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="455.0" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.5</text>
+<text x="58" y="199" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">BET · 8</text>
+<rect x="231" y="183" width="108.79" height="17" rx="3" fill="#75a99f"/>
+<text x="524" y="198" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.243</text>
+<text x="58" y="236" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="640" text-anchor="start">BET · 12</text>
+<rect x="231" y="220" width="133.14" height="17" rx="3" fill="#8bd8c9"/>
+<text x="524" y="235" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.297</text>
+<text x="58" y="273" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">BET · 16</text>
+<rect x="231" y="257" width="118.07" height="17" rx="3" fill="#75a99f"/>
+<text x="524" y="272" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.264</text>
+<text x="58" y="310" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Gradient × input</text>
+<rect x="231" y="294" width="141.18" height="17" rx="3" fill="#8498ad"/>
+<text x="524" y="309" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.315</text>
+<text x="58" y="347" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Attention rollout</text>
+<rect x="231" y="331" width="187.35" height="17" rx="3" fill="#8498ad"/>
+<text x="524" y="346" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.418</text>
+<text x="58" y="384" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Random</text>
+<rect x="231" y="368" width="177.53" height="17" rx="3" fill="#8498ad"/>
+<text x="524" y="383" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.396</text>
+<rect x="576" y="120" width="504" height="331" rx="10" fill="#172432" stroke="#344857"/>
+<text x="595" y="158" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Insertion AUC · higher is better</text>
+<path d="M767.0 178L767.0 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="767.0" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.0</text>
+<path d="M811.8 178L811.8 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="811.8" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M856.6 178L856.6 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="856.6" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M901.4 178L901.4 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="901.4" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.3</text>
+<path d="M946.2 178L946.2 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="946.2" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.4</text>
+<path d="M991.0 178L991.0 414" stroke="#344857" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="991.0" y="436" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" text-anchor="middle">0.5</text>
+<text x="594" y="199" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">BET · 8</text>
+<rect x="767" y="183" width="180.99" height="17" rx="3" fill="#75a99f"/>
+<text x="1060" y="198" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.404</text>
+<text x="594" y="236" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="640" text-anchor="start">BET · 12</text>
+<rect x="767" y="220" width="180.3" height="17" rx="3" fill="#8bd8c9"/>
+<text x="1060" y="235" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.402</text>
+<text x="594" y="273" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">BET · 16</text>
+<rect x="767" y="257" width="188.72" height="17" rx="3" fill="#75a99f"/>
+<text x="1060" y="272" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.421</text>
+<text x="594" y="310" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Gradient × input</text>
+<rect x="767" y="294" width="184.03" height="17" rx="3" fill="#8498ad"/>
+<text x="1060" y="309" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.411</text>
+<text x="594" y="347" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Attention rollout</text>
+<rect x="767" y="331" width="132.92" height="17" rx="3" fill="#8498ad"/>
+<text x="1060" y="346" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.297</text>
+<text x="594" y="384" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Random</text>
+<rect x="767" y="368" width="173.82" height="17" rx="3" fill="#8498ad"/>
+<text x="1060" y="383" fill="#f0f5f5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="600" text-anchor="end">0.388</text>
+<path d="M40 463L1080 463" stroke="#344857" stroke-width="2" fill="none"/>
+<text x="42" y="492" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">BET layer 12 ranked ahead of rollout on both metrics. Gradient × input was stronger on insertion.</text>
+</svg>

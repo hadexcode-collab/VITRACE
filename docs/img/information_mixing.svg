@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="392" viewBox="0 0 1120 392" role="img" aria-labelledby="title description">
+<title id="title">Information mixing across patch blocks</title><desc id="description">A four-patch schematic shows each receiving token changing from one origin color to a mixture as blocks exchange values.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="392" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">A token keeps its seat while its information moves</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Schematic · colours identify sources and band widths are illustrative</text>
+<text x="42" y="142" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="24" font-weight="650" text-anchor="start">Original patches</text>
+<text x="42" y="182" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">A</text>
+<rect x="76" y="164" width="218" height="22" rx="4" fill="#ffab92"/>
+<text x="42" y="222" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">B</text>
+<rect x="76" y="204" width="218" height="22" rx="4" fill="#87bafa"/>
+<text x="42" y="262" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">C</text>
+<rect x="76" y="244" width="218" height="22" rx="4" fill="#e4c57b"/>
+<text x="42" y="302" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">D</text>
+<rect x="76" y="284" width="218" height="22" rx="4" fill="#af9ee8"/>
+<text x="420" y="142" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="24" font-weight="650" text-anchor="start">After a block</text>
+<text x="420" y="182" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">A</text>
+<rect x="454" y="164" width="130.0" height="22" rx="4" fill="#ffab92"/>
+<rect x="586.0" y="164" width="48.6" height="22" rx="4" fill="#87bafa"/>
+<rect x="636.6" y="164" width="13.4" height="22" rx="4" fill="#e4c57b"/>
+<rect x="652.0" y="164" width="20.0" height="22" rx="4" fill="#af9ee8"/>
+<text x="420" y="222" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">B</text>
+<rect x="454" y="204" width="20.0" height="22" rx="4" fill="#ffab92"/>
+<rect x="476.0" y="204" width="141.0" height="22" rx="4" fill="#87bafa"/>
+<rect x="619.0" y="204" width="20.0" height="22" rx="4" fill="#e4c57b"/>
+<rect x="641.0" y="204" width="31.0" height="22" rx="4" fill="#af9ee8"/>
+<text x="420" y="262" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">C</text>
+<rect x="454" y="244" width="31.0" height="22" rx="4" fill="#ffab92"/>
+<rect x="487.0" y="244" width="37.6" height="22" rx="4" fill="#87bafa"/>
+<rect x="526.6" y="244" width="130.0" height="22" rx="4" fill="#e4c57b"/>
+<rect x="658.6" y="244" width="13.4" height="22" rx="4" fill="#af9ee8"/>
+<text x="420" y="302" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">D</text>
+<rect x="454" y="284" width="44.2" height="22" rx="4" fill="#ffab92"/>
+<rect x="500.2" y="284" width="26.6" height="22" rx="4" fill="#87bafa"/>
+<rect x="528.8" y="284" width="22.2" height="22" rx="4" fill="#e4c57b"/>
+<rect x="553.0" y="284" width="119.0" height="22" rx="4" fill="#af9ee8"/>
+<text x="800" y="142" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="24" font-weight="650" text-anchor="start">Later tokens</text>
+<text x="800" y="182" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">A</text>
+<rect x="834" y="164" width="53.0" height="22" rx="4" fill="#ffab92"/>
+<rect x="889.0" y="164" width="101.4" height="22" rx="4" fill="#87bafa"/>
+<rect x="992.4" y="164" width="35.4" height="22" rx="4" fill="#e4c57b"/>
+<rect x="1029.8" y="164" width="22.2" height="22" rx="4" fill="#af9ee8"/>
+<text x="800" y="222" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">B</text>
+<rect x="834" y="204" width="86.0" height="22" rx="4" fill="#ffab92"/>
+<rect x="922.0" y="204" width="61.8" height="22" rx="4" fill="#87bafa"/>
+<rect x="985.8" y="204" width="33.2" height="22" rx="4" fill="#e4c57b"/>
+<rect x="1021.0" y="204" width="31.0" height="22" rx="4" fill="#af9ee8"/>
+<text x="800" y="262" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">C</text>
+<rect x="834" y="244" width="28.8" height="22" rx="4" fill="#ffab92"/>
+<rect x="864.8" y="244" width="72.8" height="22" rx="4" fill="#87bafa"/>
+<rect x="939.6" y="244" width="75.0" height="22" rx="4" fill="#e4c57b"/>
+<rect x="1016.6" y="244" width="35.4" height="22" rx="4" fill="#af9ee8"/>
+<text x="800" y="302" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="550" text-anchor="start">D</text>
+<rect x="834" y="284" width="59.6" height="22" rx="4" fill="#ffab92"/>
+<rect x="895.6" y="284" width="39.8" height="22" rx="4" fill="#87bafa"/>
+<rect x="937.4" y="284" width="57.4" height="22" rx="4" fill="#e4c57b"/>
+<rect x="996.8" y="284" width="55.2" height="22" rx="4" fill="#af9ee8"/>
+<path d="M318 175L383.0 175.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M393 175L383.0 171.0L383.0 179.0Z" fill="#344857"/>
+<path d="M697 175L762.0 175.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M772 175L762.0 171.0L762.0 179.0Z" fill="#344857"/>
+<path d="M318 215L383.0 215.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M393 215L383.0 211.0L383.0 219.0Z" fill="#344857"/>
+<path d="M697 215L762.0 215.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M772 215L762.0 211.0L762.0 219.0Z" fill="#344857"/>
+<path d="M318 255L383.0 255.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M393 255L383.0 251.0L383.0 259.0Z" fill="#344857"/>
+<path d="M697 255L762.0 255.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M772 255L762.0 251.0L762.0 259.0Z" fill="#344857"/>
+<path d="M318 295L383.0 295.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M393 295L383.0 291.0L383.0 299.0Z" fill="#344857"/>
+<path d="M697 295L762.0 295.0" stroke="#344857" stroke-width="2.4" fill="none"/><path d="M772 295L762.0 291.0L762.0 299.0Z" fill="#344857"/>
+<path d="M40 341L1080 341" stroke="#344857" stroke-width="2" fill="none"/>
+<text x="42" y="370" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Token A can carry evidence from B, C and D. BET keeps those origins addressable.</text>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" role="img" aria-labelledby="title description">
+<title id="title">Deletion, insertion and signed-removal protocol</title><desc id="description">Replace or restore ranked input patches at matched budgets, with separate sign tests on fixed-target logits.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="420" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">Score first, perturb afterward</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Hold the clean top-1 target fixed and use the same patch order and fill conventions</text>
+<rect x="40" y="127" width="323" height="136" rx="10" fill="#172432" stroke="#344857"/>
+<text x="58" y="164" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Deletion</text>
+<text x="58" y="196" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Start from the clean crop.</text>
+<text x="58" y="222" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Replace ranked patches with mean.</text>
+<text x="58" y="248" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Lower probability AUC is better.</text>
+<rect x="398" y="127" width="323" height="136" rx="10" fill="#172432" stroke="#344857"/>
+<text x="416" y="164" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Insertion</text>
+<text x="416" y="196" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Start from the mean-colour crop.</text>
+<text x="416" y="222" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Restore patches in the same order.</text>
+<text x="416" y="248" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Higher probability AUC is better.</text>
+<rect x="756" y="127" width="324" height="136" rx="10" fill="#172432" stroke="#344857"/>
+<text x="774" y="164" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Signed removal</text>
+<text x="774" y="196" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Run positive and negative lists.</text>
+<text x="774" y="222" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Use budgets of 10, 20 and 39.</text>
+<text x="774" y="248" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Measure changes in target logits.</text>
+<rect x="60" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="74" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="88" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="102" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="60" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="74" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="88" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="102" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="60" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="74" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="88" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="102" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<path d="M119 315L137.0 315.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M147 315L137.0 311.0L137.0 319.0Z" fill="#b6c7ce"/>
+<rect x="157" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="171" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="185" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="199" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="157" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="171" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="185" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="199" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="157" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="171" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="185" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="199" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<path d="M216 315L234.0 315.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M244 315L234.0 311.0L234.0 319.0Z" fill="#b6c7ce"/>
+<rect x="254" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="268" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="282" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="296" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="254" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="268" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="282" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="296" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="254" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="268" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="282" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="296" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="418" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="432" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="446" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="460" y="296" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="418" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="432" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="446" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="460" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="418" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="432" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="446" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="460" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<path d="M477 315L495.0 315.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M505 315L495.0 311.0L495.0 319.0Z" fill="#b6c7ce"/>
+<rect x="515" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="529" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="543" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="557" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="515" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="529" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="543" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="557" y="310" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="515" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="529" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="543" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<rect x="557" y="324" width="11" height="11" rx="2" fill="#344857"/>
+<path d="M574 315L592.0 315.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M602 315L592.0 311.0L592.0 319.0Z" fill="#b6c7ce"/>
+<rect x="612" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="626" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="640" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="654" y="296" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="612" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="626" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="640" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="654" y="310" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="612" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="626" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="640" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<rect x="654" y="324" width="11" height="11" rx="2" fill="#8bd8c9"/>
+<text x="777" y="312" fill="#ff927c" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="590" text-anchor="start">Positive removal · expect a drop</text>
+<text x="777" y="342" fill="#8abdf7" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="590" text-anchor="start">Negative removal · expect a rise</text>
+<path d="M40 368L1080 368" stroke="#344857" stroke-width="2" fill="none"/>
+<text x="42" y="397" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">AUC uses target probability over the fraction changed. Signed checks use raw logits.</text>
+</svg>

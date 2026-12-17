@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="429" viewBox="0 0 1120 429" role="img" aria-labelledby="title description">
+<title id="title">CaiT XS24 architecture</title><desc id="description">Input patches move through 24 talking-head blocks, two class-only blocks, and an ImageNet head. LayerScale gates both residual branches.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="429" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">CaiT separates patch processing from class attention</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Adapted CaiT-XS24 · one image, one late class token</text>
+<rect x="40" y="121" width="210" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="58" y="158" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Image to tokens</text>
+<text x="58" y="190" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">224 × 224 RGB</text>
+<text x="58" y="216" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">16 × 16 pixel patches</text>
+<text x="58" y="242" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">196 patch tokens</text>
+<rect x="282" y="121" width="244" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="300" y="158" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">24 patch blocks</text>
+<text x="300" y="190" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">196 tokens, width 288</text>
+<text x="300" y="216" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">six heads, width 48</text>
+<text x="300" y="242" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">talking-head attention</text>
+<rect x="558" y="121" width="262" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="576" y="158" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">2 class-attention blocks</text>
+<text x="576" y="190" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">one class query</text>
+<text x="576" y="216" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">197 keys · class + patches</text>
+<text x="576" y="242" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">patch stream stays fixed</text>
+<rect x="852" y="121" width="228" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="870" y="158" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Classifier</text>
+<text x="870" y="190" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">normalize token states</text>
+<text x="870" y="216" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">read final class token</text>
+<text x="870" y="242" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">1,000 ImageNet logits</text>
+<path d="M253 198L269.0 198.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M279 198L269.0 194.0L269.0 202.0Z" fill="#b6c7ce"/>
+<path d="M529 198L545.0 198.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M555 198L545.0 194.0L545.0 202.0Z" fill="#b6c7ce"/>
+<path d="M823 198L839.0 198.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M849 198L839.0 194.0L839.0 202.0Z" fill="#b6c7ce"/>
+<rect x="40" y="294" width="1040" height="109" rx="10" fill="#122831" stroke="#344857"/>
+<text x="60" y="326" fill="#8bd8c9" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" font-weight="650" text-anchor="start">Inside each block</text>
+<text x="60" y="357" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Pre-norm, attention, LayerScale, residual add</text>
+<text x="60" y="385" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Pre-norm, MLP, LayerScale, residual add</text>
+<text x="1059" y="357" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="500" text-anchor="end">Native positions   24 × 24</text>
+<text x="1059" y="385" fill="#b6c7ce" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="500" text-anchor="end">Adapted positions  14 × 14</text>
+</svg>

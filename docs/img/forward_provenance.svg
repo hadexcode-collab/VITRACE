@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="403" viewBox="0 0 1120 403" role="img" aria-labelledby="title description">
+<title id="title">Forward provenance through the prefix</title><desc id="description">Origin-specific embeddings pass through observed attention and affine MLP surrogates while positions and biases get their own origin.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="403" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">Forward provenance keeps origins addressable</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Run one observed-state affine prefix for each original source, in chunks</text>
+<rect x="40" y="127" width="234" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="58" y="164" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Seed origin o</text>
+<text x="58" y="196" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Patch o starts at row o.</text>
+<text x="58" y="222" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Other rows start at zero.</text>
+<text x="58" y="248" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Width 288 at every row.</text>
+<rect x="312" y="127" width="253" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="330" y="164" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">Attention branch</text>
+<text x="330" y="196" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Center channels and scale.</text>
+<text x="330" y="222" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Mix projected values.</text>
+<text x="330" y="248" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Project out and scale.</text>
+<rect x="603" y="127" width="238" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="621" y="164" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">MLP branch</text>
+<text x="621" y="196" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Center and scale again.</text>
+<text x="621" y="222" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Apply the GELU gate.</text>
+<text x="621" y="248" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Project back and scale.</text>
+<rect x="879" y="127" width="201" height="151" rx="10" fill="#172432" stroke="#344857"/>
+<text x="897" y="164" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="660" text-anchor="start">At the cut</text>
+<text x="897" y="196" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">196 × 288 array</text>
+<text x="897" y="222" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Both residuals kept.</text>
+<path d="M277 198L299.0 198.0" stroke="#8bd8c9" stroke-width="2.4" fill="none"/><path d="M309 198L299.0 194.0L299.0 202.0Z" fill="#8bd8c9"/>
+<path d="M568 198L590.0 198.0" stroke="#8bd8c9" stroke-width="2.4" fill="none"/><path d="M600 198L590.0 194.0L590.0 202.0Z" fill="#8bd8c9"/>
+<path d="M844 198L866.0 198.0" stroke="#8bd8c9" stroke-width="2.4" fill="none"/><path d="M876 198L866.0 194.0L866.0 202.0Z" fill="#8bd8c9"/>
+<rect x="40" y="306" width="1040" height="75" rx="10" fill="#122831" stroke="#344857"/>
+<text x="60" y="338" fill="#8bd8c9" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="640" text-anchor="start">A separate source carries positions and affine biases.</text>
+<text x="60" y="365" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Observed routing, LayerNorm scales and GELU multipliers stay fixed across origins.</text>
+</svg>

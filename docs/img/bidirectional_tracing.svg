@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="395" viewBox="0 0 1120 395" role="img" aria-labelledby="title description">
+<title id="title">BET flow</title><desc id="description">An affine prefix and the native suffix gradient meet after patch block 12, yielding one signed contraction per original patch.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#12202c"/></linearGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#5a7c8e" opacity=".15"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="395" rx="22" fill="url(#surface)"/>
+<text x="40" y="55" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="35" font-weight="720" text-anchor="start">Two computations meet at block 12</text>
+<text x="42" y="91" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Forward traces the source. Backward measures the target’s local sensitivity.</text>
+<rect x="40" y="123" width="323" height="132" rx="10" fill="#172432" stroke="#8bd8c9"/>
+<rect x="757" y="123" width="323" height="132" rx="10" fill="#172432" stroke="#f5cf85"/>
+<text x="60" y="158" fill="#8bd8c9" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="25" font-weight="690" text-anchor="start">Forward provenance</text>
+<text x="60" y="191" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">196 original patch origins</text>
+<text x="60" y="220" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Affine prefix · blocks 1–12</text>
+<text x="777" y="158" fill="#f5cf85" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="25" font-weight="690" text-anchor="start">Backward sensitivity</text>
+<text x="777" y="191" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">One target-logit gradient</text>
+<text x="777" y="220" fill="#b6c7ce" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">True suffix · blocks 13–24 + head</text>
+<rect x="457" y="120" width="206" height="141" rx="14" fill="#21363b" stroke="#8bd8c9"/>
+<text x="560" y="169" fill="#8bd8c9" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="1">MEETING CUT</text>
+<text x="560" y="210" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="29" font-weight="740" text-anchor="middle">Block 12</text>
+<path d="M371 189L438.0 189.0" stroke="#8bd8c9" stroke-width="2.4" fill="none"/><path d="M448 189L438.0 185.0L438.0 193.0Z" fill="#8bd8c9"/>
+<path d="M749 189L682.0 189.0" stroke="#f5cf85" stroke-width="2.4" fill="none"/><path d="M672 189L682.0 193.0L682.0 185.0Z" fill="#f5cf85"/>
+<path d="M560 267L560.0 290.0" stroke="#b6c7ce" stroke-width="2.4" fill="none"/><path d="M560 300L564.0 290.0L556.0 290.0Z" fill="#b6c7ce"/>
+<rect x="309" y="306" width="502" height="64" rx="12" fill="#20313e" stroke="#344857"/>
+<text x="560" y="345" fill="#f0f5f5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" font-weight="650" text-anchor="middle">Contract per origin · 196 signed scores</text>
+</svg>
